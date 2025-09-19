@@ -1,0 +1,117 @@
+header ul {
+  list-style: none;
+  margin: 0.2em;
+  padding: 1em 1em;
+  /* top/bund højre/venstre*/
+  background-color: beige;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+li {
+  padding: 0.5em 0.5em 0.5em 0.5em;
+  margin: 1em 1em 1em 1em;
+  margin-bottom: 1px;
+}
+nav a:hover {
+  background-color: bisque;
+  color: rgb(255, 255, 255);
+}
+.knap {
+  font-size: 1em;
+  background-color: beige;
+  margin: 3em;
+  padding: 1em;
+  border-radius: 1em;
+  text-decoration: none;
+}
+.knap:hover {
+  background-color: bisque;
+  color: white;
+}
+span {
+  content: "\261E";
+  font-size: 2em;
+  color: pink;
+  padding-left: 0.5em;
+  font-style: italic;
+}
+h1 {
+  font-family: "Oranienbaum", serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 25px;
+  background-color: beige;
+}
+h2 {
+  font-family: "Oranienbaum", serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 25px;
+  margin: 1em 0.5em 0.5em 0.9em;
+  background-color: beige;
+}
+h3 {
+  font-family: "Oranienbaum", serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 20px;
+  margin: 0.5em 0.5em 0.5em 0.6em;
+  background-color: beige;
+}
+body {
+  font-family: "Oranienbaum", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size: 18px;
+}
+dl {
+  font-family: "Oranienbaum", serif;
+  font-weight: 900;
+  font-style: normal;
+  font-size: 15px;
+  padding: 10px;
+  margin: 2.5px;
+}
+ul {
+  font-size: 17px;
+  padding-left: 2px;
+}
+
+img {
+  max-width: 100%;
+  width: 100%;
+  border-radius: 7px;
+  box-shadow: 6px 6px 6px rgb(215, 195, 114);
+  margin: 0.3em 0.3em 0.3em 0.3em;
+  display: block;
+}
+body {
+  background-color: rgb(255, 255, 242);
+}
+p {
+  margin: 0em 1em 2em 1.2em;
+}
+dd,
+dt {
+  align-items: center;
+  font-size: 18px;
+  margin: 10px;
+  padding: 10px;
+  gap: 2em;
+}
+dt {
+  font-style: italic;
+  background-color: azure;
+}
+dd {
+  background-color: rgb(214, 248, 248);
+}
+figure {
+  margin: 0;
+  padding: 0;
+}
+footer {
+  background-color: rgb(220, 241, 245);
+}
